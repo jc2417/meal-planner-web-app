@@ -4,6 +4,25 @@ A university final-year **team project** exploring a meal-planning application f
 
 My main contribution was on the **front end**: implementing the web pages and styling with HTML/CSS/JavaScript, collecting meal-search inputs and connecting the ingredient-search interaction to the team's Express API. I also used Git/GitHub with feature branches and pull requests to integrate work across the team.
 
+## Application screenshots
+
+The screenshots below show the implemented interface, including the account pages and the ingredient search page with returned meal cards.
+
+### Sign-in and sign-up
+
+<p align="center">
+  <img src="docs/screenshots/sign-in.png" alt="Meal Planner sign-in page" width="48%">
+  <img src="docs/screenshots/sign-up.png" alt="Meal Planner sign-up page" width="48%">
+</p>
+
+### Ingredient search and results
+
+<p align="center">
+  <img src="docs/screenshots/ingredient-search-page.png" alt="Meal Planner ingredient search page with filter requirements" width="48%">
+  <img src="docs/screenshots/ingredient-search-results.png" alt="Meal Planner ingredient search form with example meal results" width="48%">
+</p>
+</p>
+
 ## Project overview
 
 The application was designed around the idea that meal suggestions should account for what a user already has available, rather than assuming a fully equipped kitchen or advanced cooking skills.
